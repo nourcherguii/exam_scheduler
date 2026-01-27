@@ -1,0 +1,93 @@
+:root{
+  --violet-900:#4c1d95;
+  --violet-800:#5b21b6;
+  --violet-700:#6d28d9;
+  --violet-600:#7c3aed;
+  --violet-500:#8b5cf6;
+  --green-600:#059669;
+  --green-500:#10b981;
+  --bg0:#0b1120;
+  --bg1:#020617;
+  --card:rgba(255,255,255,.06);
+  --stroke:rgba(255,255,255,.12);
+  --text:#e5e7eb;
+  --muted:rgba(226,232,240,.78);
+}
+
+html,body{height:100%}
+
+/* Global typography */
+body{
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, "Noto Sans", "Liberation Sans", sans-serif;
+  color: var(--text);
+}
+
+/* Apply this class on body to get the unified look */
+.theme-violet{
+  background: linear-gradient(135deg, var(--bg0) 0%, #312e81 40%, var(--violet-700) 100%);
+}
+
+/* Generic cards */
+.theme-violet .ui-panel,
+.theme-violet .ui-card{
+  background: var(--card) !important;
+  border: 1px solid var(--stroke) !important;
+  border-radius: 18px;
+  backdrop-filter: blur(18px);
+}
+
+.theme-violet .ui-panel{
+  border-radius: 26px;
+  box-shadow: 0 30px 80px rgba(0,0,0,.55);
+  overflow: hidden;
+}
+
+/* Inputs */
+.theme-violet input,
+.theme-violet select,
+.theme-violet textarea{
+  background: rgba(2,6,23,.75) !important;
+  color: var(--text) !important;
+  border-color: rgba(148,163,184,.22) !important;
+}
+.theme-violet input:focus,
+.theme-violet select:focus,
+.theme-violet textarea:focus{
+  outline: none !important;
+  box-shadow: 0 0 0 2px rgba(16,185,129,.35) !important;
+  border-color: rgba(16,185,129,.9) !important;
+}
+
+/* Remove old “gold” look quickly (for big dashboards) */
+.theme-violet [class*="text-yellow-"],
+.theme-violet [class*="text-gold"]{
+  color: var(--green-500) !important;
+}
+.theme-violet [class*="bg-yellow-"],
+.theme-violet [class*="from-yellow-"],
+.theme-violet [class*="to-yellow-"]{
+  background-color: rgba(16,185,129,.18) !important;
+}
+.theme-violet [class*="border-yellow-"],
+.theme-violet [class*="border-gold"]{
+  border-color: rgba(16,185,129,.45) !important;
+}
+
+/* Neutralize old navy gradients when present */
+.theme-violet [class*="bg-navy-gradient"]{
+  background: linear-gradient(135deg, var(--violet-700) 0%, var(--violet-500) 60%, var(--green-500) 120%) !important;
+}
+
+/* Sidebar “active” helpers used in some dashboards */
+.theme-violet .sidebar-item-active{
+  background: rgba(124,58,237,.22) !important;
+  color: #ddd6fe !important;
+  border-left-color: var(--green-500) !important;
+}
+
+/* Make Playfair class harmless if still referenced */
+.theme-violet .playfair{
+  font-family: ui-sans-serif, system-ui, "Segoe UI", Roboto, Arial, sans-serif !important;
+  letter-spacing: .02em;
+}
+

@@ -1,0 +1,461 @@
+{
+    "success": true,
+    "total_students": 22,
+    "students": [
+        {
+            "matricule": "222231300001",
+            "nom": "BENALI",
+            "prenom": "Mohammed",
+            "email": "benali_mohammed_2_chim@univ-boumerdes.dz",
+            "nom_departement": "Département de Chimie",
+            "nom_formation": "Chimie (LMD)",
+            "nom_niveau": "L1",
+            "nom_specialite": "Chimie"
+        },
+        {
+            "matricule": "212131300001",
+            "nom": "KHALDI",
+            "prenom": "Walid",
+            "email": "khaldi_walid_2_chim@univ-boumerdes.dz",
+            "nom_departement": "Département de Chimie",
+            "nom_formation": "Chimie (LMD)",
+            "nom_niveau": "L2",
+            "nom_specialite": "Chimie"
+        },
+        {
+            "matricule": "202031300001",
+            "nom": "DAHMAN",
+            "prenom": "Zineb",
+            "email": "dahman_zineb_2_chim@univ-boumerdes.dz",
+            "nom_departement": "Département de Chimie",
+            "nom_formation": "Chimie (LMD)",
+            "nom_niveau": "L3",
+            "nom_specialite": "Chimie"
+        },
+        {
+            "matricule": "222231300101",
+            "nom": "KADRI",
+            "prenom": "Abdelhakim",
+            "email": "kadri_abdelhakim_2_chim@univ-boumerdes.dz",
+            "nom_departement": "Département de Chimie",
+            "nom_formation": "Chimie (LMD)",
+            "nom_niveau": "M1",
+            "nom_specialite": "Chimie"
+        },
+        {
+            "matricule": "212131300101",
+            "nom": "ABDERRAHMAN",
+            "prenom": "Salma",
+            "email": "abderrahman_salma_2_chim@univ-boumerdes.dz",
+            "nom_departement": "Département de Chimie",
+            "nom_formation": "Chimie (LMD)",
+            "nom_niveau": "M2",
+            "nom_specialite": "Chimie"
+        },
+        {
+            "matricule": "202031994140",
+            "nom": "BENSMAIL",
+            "prenom": "Tarek",
+            "email": "bensmail_tarek_45_fs@univ-boumerdes.dz",
+            "nom_departement": "Département Informatique",
+            "nom_formation": "Informatique (LMD)",
+            "nom_niveau": "L1",
+            "nom_specialite": "Informatique"
+        },
+        {
+            "matricule": "202031994162",
+            "nom": "ZAIM",
+            "prenom": "Abdelhakim",
+            "email": "zaim_abdelhakim_67_fs@univ-boumerdes.dz",
+            "nom_departement": "Département Informatique",
+            "nom_formation": "Informatique (LMD)",
+            "nom_niveau": "L2",
+            "nom_specialite": "Informatique"
+        },
+        {
+            "matricule": "202031994219",
+            "nom": "ABDERRAHMAN",
+            "prenom": "Kamel",
+            "email": "abderrahman_kamel_124_fs@univ-boumerdes.dz",
+            "nom_departement": "Département Informatique",
+            "nom_formation": "Informatique (LMD)",
+            "nom_niveau": "L3",
+            "nom_specialite": "Systèmes Informatiques (SI)"
+        },
+        {
+            "matricule": "171731049272",
+            "nom": "SID EL MELKI",
+            "prenom": "FATEH",
+            "email": "sid_el_melki_fateh_fs@univ-boumerdes.dz",
+            "nom_departement": "Département Informatique",
+            "nom_formation": "Informatique (LMD)",
+            "nom_niveau": "M1",
+            "nom_specialite": "Génie Logiciel (GL)"
+        },
+        {
+            "matricule": "202032994239",
+            "nom": "ABDERRAHMAN",
+            "prenom": "Walid",
+            "email": "abderrahman_walid_144_fs@univ-boumerdes.dz",
+            "nom_departement": "Département Informatique",
+            "nom_formation": "Informatique (LMD)",
+            "nom_niveau": "M1",
+            "nom_specialite": "Intelligence Artificielle (IA)"
+        },
+        {
+            "matricule": "202032994272",
+            "nom": "CHALABI",
+            "prenom": "Wissal",
+            "email": "chalabi_wissal_177_fs@univ-boumerdes.dz",
+            "nom_departement": "Département Informatique",
+            "nom_formation": "Informatique (LMD)",
+            "nom_niveau": "M2",
+            "nom_specialite": "Génie Logiciel (GL)"
+        },
+        {
+            "matricule": "202031994491",
+            "nom": "LARBI",
+            "prenom": "Aicha",
+            "email": "larbi_aicha_396_fs@univ-boumerdes.dz",
+            "nom_departement": "Département Informatique",
+            "nom_formation": "Informatique (LMD)",
+            "nom_niveau": "M2",
+            "nom_specialite": "Intelligence Artificielle (IA)"
+        },
+        {
+            "matricule": "222231000001",
+            "nom": "BENALI",
+            "prenom": "Mohammed",
+            "email": "benali_mohammed_0_math@univ-boumerdes.dz",
+            "nom_departement": "Département Mathématiques",
+            "nom_formation": "Mathématiques (LMD)",
+            "nom_niveau": "L1",
+            "nom_specialite": "Mathématiques"
+        },
+        {
+            "matricule": "212131000001",
+            "nom": "KHALDI",
+            "prenom": "Walid",
+            "email": "khaldi_walid_0_math@univ-boumerdes.dz",
+            "nom_departement": "Département Mathématiques",
+            "nom_formation": "Mathématiques (LMD)",
+            "nom_niveau": "L2",
+            "nom_specialite": "Mathématiques"
+        },
+        {
+            "matricule": "202031000001",
+            "nom": "DAHMAN",
+            "prenom": "Zineb",
+            "email": "dahman_zineb_0_math@univ-boumerdes.dz",
+            "nom_departement": "Département Mathématiques",
+            "nom_formation": "Mathématiques (LMD)",
+            "nom_niveau": "L3",
+            "nom_specialite": "Mathématiques"
+        },
+        {
+            "matricule": "222231100001",
+            "nom": "KADRI",
+            "prenom": "Abdelhakim",
+            "email": "kadri_abdelhakim_0_math@univ-boumerdes.dz",
+            "nom_departement": "Département Mathématiques",
+            "nom_formation": "Mathématiques (LMD)",
+            "nom_niveau": "M1",
+            "nom_specialite": "Analyse Mathématique et Applications"
+        },
+        {
+            "matricule": "212131100001",
+            "nom": "ABDERRAHMAN",
+            "prenom": "Salma",
+            "email": "abderrahman_salma_0_math@univ-boumerdes.dz",
+            "nom_departement": "Département Mathématiques",
+            "nom_formation": "Mathématiques (LMD)",
+            "nom_niveau": "M2",
+            "nom_specialite": "Analyse Mathématique et Applications"
+        },
+        {
+            "matricule": "222231200001",
+            "nom": "BENALI",
+            "prenom": "Mohammed",
+            "email": "benali_mohammed_1_phys@univ-boumerdes.dz",
+            "nom_departement": "Département Physique",
+            "nom_formation": "Physique (LMD)",
+            "nom_niveau": "L1",
+            "nom_specialite": "Physique"
+        },
+        {
+            "matricule": "212131200001",
+            "nom": "KHALDI",
+            "prenom": "Walid",
+            "email": "khaldi_walid_1_phys@univ-boumerdes.dz",
+            "nom_departement": "Département Physique",
+            "nom_formation": "Physique (LMD)",
+            "nom_niveau": "L2",
+            "nom_specialite": "Physique"
+        },
+        {
+            "matricule": "202031200001",
+            "nom": "DAHMAN",
+            "prenom": "Zineb",
+            "email": "dahman_zineb_1_phys@univ-boumerdes.dz",
+            "nom_departement": "Département Physique",
+            "nom_formation": "Physique (LMD)",
+            "nom_niveau": "L3",
+            "nom_specialite": "Physique"
+        },
+        {
+            "matricule": "222231200101",
+            "nom": "KADRI",
+            "prenom": "Abdelhakim",
+            "email": "kadri_abdelhakim_1_phys@univ-boumerdes.dz",
+            "nom_departement": "Département Physique",
+            "nom_formation": "Physique (LMD)",
+            "nom_niveau": "M1",
+            "nom_specialite": "Physique"
+        },
+        {
+            "matricule": "212131200101",
+            "nom": "ABDERRAHMAN",
+            "prenom": "Salma",
+            "email": "abderrahman_salma_1_phys@univ-boumerdes.dz",
+            "nom_departement": "Département Physique",
+            "nom_formation": "Physique (LMD)",
+            "nom_niveau": "M2",
+            "nom_specialite": "Physique"
+        }
+    ],
+    "grouped_by_structure": {
+        "Département de Chimie": {
+            "Chimie (LMD)": {
+                "L1": {
+                    "Chimie": [
+                        {
+                            "matricule": "222231300001",
+                            "nom": "BENALI",
+                            "prenom": "Mohammed",
+                            "email": "benali_mohammed_2_chim@univ-boumerdes.dz"
+                        }
+                    ]
+                },
+                "L2": {
+                    "Chimie": [
+                        {
+                            "matricule": "212131300001",
+                            "nom": "KHALDI",
+                            "prenom": "Walid",
+                            "email": "khaldi_walid_2_chim@univ-boumerdes.dz"
+                        }
+                    ]
+                },
+                "L3": {
+                    "Chimie": [
+                        {
+                            "matricule": "202031300001",
+                            "nom": "DAHMAN",
+                            "prenom": "Zineb",
+                            "email": "dahman_zineb_2_chim@univ-boumerdes.dz"
+                        }
+                    ]
+                },
+                "M1": {
+                    "Chimie": [
+                        {
+                            "matricule": "222231300101",
+                            "nom": "KADRI",
+                            "prenom": "Abdelhakim",
+                            "email": "kadri_abdelhakim_2_chim@univ-boumerdes.dz"
+                        }
+                    ]
+                },
+                "M2": {
+                    "Chimie": [
+                        {
+                            "matricule": "212131300101",
+                            "nom": "ABDERRAHMAN",
+                            "prenom": "Salma",
+                            "email": "abderrahman_salma_2_chim@univ-boumerdes.dz"
+                        }
+                    ]
+                }
+            }
+        },
+        "Département Informatique": {
+            "Informatique (LMD)": {
+                "L1": {
+                    "Informatique": [
+                        {
+                            "matricule": "202031994140",
+                            "nom": "BENSMAIL",
+                            "prenom": "Tarek",
+                            "email": "bensmail_tarek_45_fs@univ-boumerdes.dz"
+                        }
+                    ]
+                },
+                "L2": {
+                    "Informatique": [
+                        {
+                            "matricule": "202031994162",
+                            "nom": "ZAIM",
+                            "prenom": "Abdelhakim",
+                            "email": "zaim_abdelhakim_67_fs@univ-boumerdes.dz"
+                        }
+                    ]
+                },
+                "L3": {
+                    "Systèmes Informatiques (SI)": [
+                        {
+                            "matricule": "202031994219",
+                            "nom": "ABDERRAHMAN",
+                            "prenom": "Kamel",
+                            "email": "abderrahman_kamel_124_fs@univ-boumerdes.dz"
+                        }
+                    ]
+                },
+                "M1": {
+                    "Génie Logiciel (GL)": [
+                        {
+                            "matricule": "171731049272",
+                            "nom": "SID EL MELKI",
+                            "prenom": "FATEH",
+                            "email": "sid_el_melki_fateh_fs@univ-boumerdes.dz"
+                        }
+                    ],
+                    "Intelligence Artificielle (IA)": [
+                        {
+                            "matricule": "202032994239",
+                            "nom": "ABDERRAHMAN",
+                            "prenom": "Walid",
+                            "email": "abderrahman_walid_144_fs@univ-boumerdes.dz"
+                        }
+                    ]
+                },
+                "M2": {
+                    "Génie Logiciel (GL)": [
+                        {
+                            "matricule": "202032994272",
+                            "nom": "CHALABI",
+                            "prenom": "Wissal",
+                            "email": "chalabi_wissal_177_fs@univ-boumerdes.dz"
+                        }
+                    ],
+                    "Intelligence Artificielle (IA)": [
+                        {
+                            "matricule": "202031994491",
+                            "nom": "LARBI",
+                            "prenom": "Aicha",
+                            "email": "larbi_aicha_396_fs@univ-boumerdes.dz"
+                        }
+                    ]
+                }
+            }
+        },
+        "Département Mathématiques": {
+            "Mathématiques (LMD)": {
+                "L1": {
+                    "Mathématiques": [
+                        {
+                            "matricule": "222231000001",
+                            "nom": "BENALI",
+                            "prenom": "Mohammed",
+                            "email": "benali_mohammed_0_math@univ-boumerdes.dz"
+                        }
+                    ]
+                },
+                "L2": {
+                    "Mathématiques": [
+                        {
+                            "matricule": "212131000001",
+                            "nom": "KHALDI",
+                            "prenom": "Walid",
+                            "email": "khaldi_walid_0_math@univ-boumerdes.dz"
+                        }
+                    ]
+                },
+                "L3": {
+                    "Mathématiques": [
+                        {
+                            "matricule": "202031000001",
+                            "nom": "DAHMAN",
+                            "prenom": "Zineb",
+                            "email": "dahman_zineb_0_math@univ-boumerdes.dz"
+                        }
+                    ]
+                },
+                "M1": {
+                    "Analyse Mathématique et Applications": [
+                        {
+                            "matricule": "222231100001",
+                            "nom": "KADRI",
+                            "prenom": "Abdelhakim",
+                            "email": "kadri_abdelhakim_0_math@univ-boumerdes.dz"
+                        }
+                    ]
+                },
+                "M2": {
+                    "Analyse Mathématique et Applications": [
+                        {
+                            "matricule": "212131100001",
+                            "nom": "ABDERRAHMAN",
+                            "prenom": "Salma",
+                            "email": "abderrahman_salma_0_math@univ-boumerdes.dz"
+                        }
+                    ]
+                }
+            }
+        },
+        "Département Physique": {
+            "Physique (LMD)": {
+                "L1": {
+                    "Physique": [
+                        {
+                            "matricule": "222231200001",
+                            "nom": "BENALI",
+                            "prenom": "Mohammed",
+                            "email": "benali_mohammed_1_phys@univ-boumerdes.dz"
+                        }
+                    ]
+                },
+                "L2": {
+                    "Physique": [
+                        {
+                            "matricule": "212131200001",
+                            "nom": "KHALDI",
+                            "prenom": "Walid",
+                            "email": "khaldi_walid_1_phys@univ-boumerdes.dz"
+                        }
+                    ]
+                },
+                "L3": {
+                    "Physique": [
+                        {
+                            "matricule": "202031200001",
+                            "nom": "DAHMAN",
+                            "prenom": "Zineb",
+                            "email": "dahman_zineb_1_phys@univ-boumerdes.dz"
+                        }
+                    ]
+                },
+                "M1": {
+                    "Physique": [
+                        {
+                            "matricule": "222231200101",
+                            "nom": "KADRI",
+                            "prenom": "Abdelhakim",
+                            "email": "kadri_abdelhakim_1_phys@univ-boumerdes.dz"
+                        }
+                    ]
+                },
+                "M2": {
+                    "Physique": [
+                        {
+                            "matricule": "212131200101",
+                            "nom": "ABDERRAHMAN",
+                            "prenom": "Salma",
+                            "email": "abderrahman_salma_1_phys@univ-boumerdes.dz"
+                        }
+                    ]
+                }
+            }
+        }
+    },
+    "generated_at": "2026-01-14 09:01:33"
+}
